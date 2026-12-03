@@ -2,7 +2,6 @@
 
 An AI-powered cryptocurrency price prediction web application built using **Python, TensorFlow, LSTM neural networks, and Streamlit**.
 
-🌐 **Live Demo:** https://cryptoforecastai.streamlit.app/
 
 🐙 **GitHub Repository:** https://github.com/suha-2004/CryptoPricePrediction
 
@@ -362,13 +361,7 @@ The application will open in your browser.
 
 ---
 
-# 🌐 Live Demo
-
-You can access the deployed application here:
-
-## 🚀 https://cryptoforecastai.streamlit.app/
-
-The deployed application allows users to interact with the cryptocurrency prediction system directly through a web browser.
+ application allows users to interact with the cryptocurrency prediction system directly through a web browser.
 
 ---
 
@@ -494,7 +487,7 @@ Users should conduct their own research and consult qualified financial professi
 
 | Resource             | Link                                               |
 | -------------------- | -------------------------------------------------- |
-| 🌐 Live Application  | https://cryptoforecastai.streamlit.app/            |
+|              
 | 🐙 GitHub Repository | https://github.com/suha-2004/CryptoPricePrediction |
 | 💼 LinkedIn          | https://www.linkedin.com/in/suha-i-a-a769ab358/    |
 
